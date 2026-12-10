@@ -1,0 +1,15 @@
+{
+  "id": "database-schema",
+  "title": "SQLAlchemy Database Schema & Relations",
+  "extractor": {
+    "command": ["python3", ".github/projections/database-schema/extract.py"],
+    "sources": [".github/projections/database-schema/extract.py"],
+    "access": "files"
+  },
+  "renderer": "database",
+  "execution": {
+    "determinism": "pure",
+    "scope": ["backend/app/models.py"]
+  },
+  "relevance": ["backend/app/models.py"]
+}

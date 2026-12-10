@@ -1,0 +1,23 @@
+{
+  "id": "api-auth-boundaries",
+  "title": "Backend API Routes & Auth Boundaries",
+  "extractor": {
+    "command": ["python3", ".github/projections/api-auth-boundaries/extract.py"],
+    "sources": [".github/projections/api-auth-boundaries/extract.py"],
+    "access": "files"
+  },
+  "renderer": "graph",
+  "execution": {
+    "determinism": "pure",
+    "scope": [
+      "backend/app/main.py",
+      "backend/app/deps.py",
+      "backend/app/routers"
+    ]
+  },
+  "relevance": [
+    "backend/app/main.py",
+    "backend/app/deps.py",
+    "backend/app/routers/**"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "format": "projections.bookmarks",
+  "version": 0,
+  "bookmarks": [
+    {
+      "id": "auth-hardening-kb10",
+      "title": "Auth boundary tightening: Public → Optional Auth on demos/tasks (83d062c2 → 8379bd35)",
+      "projectionId": "api-auth-boundaries",
+      "before": "83d062c2",
+      "after": "8379bd35"
+    },
+    {
+      "id": "collections-history-api",
+      "title": "Add collections, history & user avatar endpoints (b46a4e86 → d08060a4)",
+      "projectionId": "api-auth-boundaries",
+      "before": "b46a4e86",
+      "after": "d08060a4"
+    },
+    {
+      "id": "collections-history-schema",
+      "title": "Add collections, collection_items, demo_views tables & FKs (b46a4e86 → d08060a4)",
+      "projectionId": "database-schema",
+      "before": "b46a4e86",
+      "after": "d08060a4"
+    },
+    {
+      "id": "ci-pipeline-evolution",
+      "title": "CI gate workflow updates (f5cd226d → df2c10fe)",
+      "projectionId": "github-actions-jobs-ci",
+      "before": "f5cd226d",
+      "after": "df2c10fe"
+    }
+  ]
+}
